@@ -10,7 +10,7 @@ jobs:
   pack_and_publish:
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/dotnet/sdk:10.0
+      image: ghcr.io/mb-dot-dev/gha-sdk-images:2.4.0
     permissions:
       contents: read
       id-token: write
